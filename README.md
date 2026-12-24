@@ -84,7 +84,7 @@ I also added **Month** and **Day Type** slicers so the results can be compared a
 
 ### Interactive Dashboard
 
-[View the interactive Power BI dashboard.](https://app.powerbi.com/links/AK_AqI-p4K?ctid=c9d5b4dd-edc8-4fac-ae79-d4544895bf2d&pbi_source=linkShare)
+[View the interactive Power BI dashboard.]([https://app.powerbi.com/links/AK_AqI-p4K?ctid=c9d5b4dd-edc8-4fac-ae79-d4544895bf2d&pbi_source=linkShare](https://app.powerbi.com/view?r=eyJrIjoiNDc3OTY2MGYtOTc0Ni00ZjQzLWFjMDUtYTE2MzI2NTMxYmZlIiwidCI6ImM5ZDViNGRkLWVkYzgtNGZhYy1hZTc5LWQ0NTQ0ODk1YmYyZCJ9))
 
 
 ## Main Analytical Question
